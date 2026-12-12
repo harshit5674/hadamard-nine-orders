@@ -1,0 +1,19 @@
+{
+  "title": "Hadamard Matrices for Nine Open Orders",
+  "creators": [
+    {
+      "name": "Verma, Harshit",
+      "affiliation": "Yale University"
+    }
+  ],
+  "description": "<p>We give explicit real Hadamard matrices of orders 3004, 4124, 4892, 5132, 5892, 6172, 7132, 7180 and 8860. All nine appeared in Table 5 of Egan, Kotsireas, London and Ó Catháin (arXiv:2610.27175) and were listed as unknown in the Hadamard Matrix Explorer (version 71, accessed 12 December 2026). The smallest order on that list was 3004.</p><p>This dataset contains the nine complete sign matrices and a standalone Python checker. Direct verification with exact integer arithmetic gives inner product zero for all 164,987,382 pairs of distinct rows. Each row has squared norm equal to the order of its matrix.</p><p>The matrices and README are licensed under CC BY 4.0. The Python checker is distributed under the MIT License.</p>",
+  "upload_type": "dataset",
+  "access_right": "open",
+  "license": "cc-by-4.0",
+  "version": "1.0",
+  "keywords": [
+    "Hadamard matrices",
+    "Hadamard conjecture",
+    "combinatorial design theory"
+  ]
+}
